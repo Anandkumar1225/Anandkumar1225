@@ -22,7 +22,7 @@ I’m a final-year B.Tech CSE student focused on building scalable enterprise wo
 - **Integrations & Testing:** Inbound/Outbound REST APIs, JSON, `curl`, Automated Test Framework (ATF), Platform Analytics
 
 **Languages & Tools**
-- JavaScript, C++, Python, Java, HTML, CSS
+- JavaScript, HTML, CSS
 - Git, GitHub, MySQL
 
 ---
@@ -54,7 +54,7 @@ Mini-project built around a custom `u_asset_request` table featuring dependent c
 
 ## 🔗 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/anand-kumar1224/
-- mailto:anandku2512@gmail.com
+mailto:anandku2512@gmail.com
 
 ---
 

@@ -1,13 +1,13 @@
 # Hi 👋, I'm Anand Kumar
 
-### ServiceNow Developer & Administrator | CSA Certified | B.Tech CSE '26
+### ServiceNow Developer & Administrator (Aspiring) | B.Tech CSE '26
 
 ---
 
 ## 👨‍💻 About Me
 I’m a final-year B.Tech CSE student focused on building scalable enterprise workflows and custom scoped applications on the **ServiceNow** platform. I enjoy automating manual processes, designing clean service portals, and integrating external systems using REST APIs.
 
-- **Certifications & Training:** ServiceNow Certified System Administrator (**CSA**) | Completed coursework for **CIS-ITSM** & **CAD**
+- **Focus & Training:** Hands-on ServiceNow Administration & Development (ITSM, Scoped Apps, Flow Designer, REST APIs), with coursework exposure to ITSM and custom application design
 - **Currently building:** Custom scoped apps, REST integrations, and automated test suites on my Personal Developer Instance
 - **Open to:** Entry-level ServiceNow Administrator, Developer, and Implementation roles
 
@@ -54,7 +54,7 @@ Mini-project built around a custom `u_asset_request` table featuring dependent c
 
 ## 🔗 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/anand-kumar1224/
-- **Email:** anandku2512@gmail.com
+- mailto:anandku2512@gmail.com
 
 ---
 

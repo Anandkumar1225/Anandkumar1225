@@ -54,7 +54,7 @@ Mini-project built around a custom `u_asset_request` table featuring dependent c
 
 ## 🔗 Connect with Me
 - **LinkedIn:** https://www.linkedin.com/in/anand-kumar1224/
-mailto:anandku2512@gmail.com
+- email:anandku2512@gmail.com
 
 ---
 

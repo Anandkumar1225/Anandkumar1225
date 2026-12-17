@@ -1,64 +1,62 @@
-<h1 align="center">Hi 👋, I'm Anand Kumar</h1>
-<h3 align="center">B.Tech CSE Student | Android & Web Developer</h3>
+# Hi 👋, I'm Anand Kumar
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anandkumar1225&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+### ServiceNow Developer & Administrator | CSA Certified | B.Tech CSE '26
 
 ---
 
-## 👨‍💻 Professional Summary
+## 👨‍💻 About Me
+I’m a final-year B.Tech CSE student focused on building scalable enterprise workflows and custom scoped applications on the **ServiceNow** platform. I enjoy automating manual processes, designing clean service portals, and integrating external systems using REST APIs.
 
-Passionate **Software Developer** with a strong foundation in **programming, algorithms, and problem-solving**.  
-Proficient in **Java and Kotlin**, with hands-on experience in **Android and Web Development**.  
-Quick learner with strong communication skills, eager to build scalable applications and contribute to real-world projects.
+- **Certifications & Training:** ServiceNow Certified System Administrator (**CSA**) | Completed coursework for **CIS-ITSM** & **CAD**
+- **Currently building:** Custom scoped apps, REST integrations, and automated test suites on my Personal Developer Instance
+- **Open to:** Entry-level ServiceNow Administrator, Developer, and Implementation roles
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ ServiceNow & Technical Skills
 
-**Languages**  
-`C++` `Java` `Kotlin` `HTML` `CSS` `Basic DSA`
+**ServiceNow Platform**
+- **ITSM & Core:** Incident, Problem, Change Management, Service Catalog, CMDB
+- **Development:** Scoped Applications, App Engine Studio, Studio, UI Builder, Workflow Studio, Flow Designer
+- **Security & Data:** Access Control Lists (ACLs), Import Sets, Transform Maps, Update Sets
+- **Integrations & Testing:** Inbound/Outbound REST APIs, JSON, `curl`, Automated Test Framework (ATF), Platform Analytics
 
-**Tools & Platforms**  
-`Android Studio` `Firebase` `MySQL` `Swing GUI` `Git` `GitHub`
+**Languages & Tools**
+- JavaScript, C++, Python, Java, HTML, CSS
+- Git, GitHub, MySQL
 
-**Core Concepts**  
-`OOP` `Data Structures & Algorithms` `Android Development` `Web Development`
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,cpp,html,css,androidstudio,firebase,mysql,git,github" />
-</p>
+## 🚀 Featured ServiceNow Projects
+
+### 1. Integration Command Center (`x_2177901_integr_0`)
+A scoped ServiceNow integration hub built to manage and monitor external system syncs.
+- Inbound REST endpoints and outbound sync services (`ICCSyncService`)
+- Automated retry queues (`ICCRetryManager`) and Flow Designer failure alerts
+- Role-based ACLs (`viewer`, `operator`, `admin`, `api_user`)
+- Platform Analytics dashboard with 13 reports & Automated Test Framework (ATF) suites
+
+### 2. Employee Onboarding & Offboarding Management (`x_2177901_employ_8`)
+An end-to-end lifecycle management app streamlining HR and IT tasks.
+- Custom UI Builder portal (`Employee Services Portal`)
+- Automated task generation via Flow Designer with dynamic due-date calculations
+- Automated email notifications across lifecycle stages
+
+### 3. Enterprise IT Support Management (EITS)
+Complete ITSM implementation packaged as an Update Set (`EITS_V1.0_Complete_Implementation`).
+- Data ingestion using Import Sets and Transform Maps
+- Automated Service Catalog laptop request workflows
+
+### 4. IT Asset Request System
+Mini-project built around a custom `u_asset_request` table featuring dependent choice fields and custom form views (`Asset Manager View`).
 
 ---
 
 ## 🔗 Connect with Me
-
-<p align="left">
-  <a href="mailto:anandku2512@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/anand-kumar1224">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/Anandkumar1225">
-    <img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github"/>
-  </a>
-</p>
+- **LinkedIn:** https://www.linkedin.com/in/anand-kumar1224/
+- **Email:** anandku2512@gmail.com
 
 ---
 
 ## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Anandkumar1225&theme=dark&hide_border=false&include_all_commits=true)
-![](https://nirzak-streak-stats.vercel.app/?user=Anandkumar1225&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anandkumar1225&theme=dark&hide_border=false&layout=compact)
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Anandkumar1225&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- Keep your existing GitHub Stats image links here -->
